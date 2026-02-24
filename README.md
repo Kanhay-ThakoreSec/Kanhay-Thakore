@@ -71,7 +71,7 @@ Currently developing SOC capabilities that achieve **100% attack detection rate*
 
 ## 🚀 Featured Projects
 
-### [Incident Response & Detection Architecture](https://github.com/Kanhay-Thakore/Incident-Response-Detection-Architecture)
+### [Incident Response & Detection Architecture](https://github.com/Kanhay-ThakoreSec/Incident-Response-Detection-Architecture)
 **Enterprise-Grade SIEM Implementation with Multi-Vector Threat Detection**
 
 Full-stack Security Operations Center for CSA271.com combining Wazuh SIEM, Snort IDS, and Volatility for comprehensive threat detection, log correlation, and forensic analysis across multi-OS infrastructure.
@@ -85,7 +85,7 @@ Full-stack Security Operations Center for CSA271.com combining Wazuh SIEM, Snort
 
 **Tech Stack:** Wazuh SIEM | Snort IDS | Volatility 3 | DumpIt | Windows Server 2016 | Ubuntu 20.04 | Kali Linux | VMware
 
-[View Project →](https://github.com/Kanhay-Thakore/Incident-Response-Detection-Architecture)
+[View Project →](https://github.com/Kanhay-ThakoreSec/Incident-Response-Detection-Architecture)
 
 ---
 
@@ -102,6 +102,8 @@ Comprehensive vulnerability assessment and remediation project focusing on high-
 - 📊 **Operational monitoring** - Web service health checks on Windows Server 2022
 
 **Tech Stack:** Nessus | Windows Server 2022 | Windows 10 | Nmap | ISO 27001 Framework
+
+[View Project →]()
 
 ## 🔧 Technologies
 ```text
